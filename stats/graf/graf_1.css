@@ -1,0 +1,247 @@
+      * {
+            -webkit-touch-callout: none; /* iOS Safari */
+            -webkit-user-select: none; /* Safari */
+            -khtml-user-select: none; /* Konqueror HTML */
+            -moz-user-select: none; /* Firefox */
+            -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Нестандартное свойство */
+
+            /* Для браузеров, поддерживающих стандартное свойство */
+            user-select: none;
+     }
+     .graf {
+            position: absolute;
+            height: 720px;
+            width: 1550px;
+            left: 1.4%;
+            top: 2%;
+            border-radius: 15px;
+
+     }
+     .btn-cust{
+        position: relative;
+        border-color: transparent;
+        width: 400px;
+        top: 100px;
+        border-radius: 15px;
+        z-index:1000;
+     }
+
+
+    @media (max-width: 1100px){
+         .graf {
+                position: absolute;
+                height: 600px;
+                width: 970px;
+                left: 1.5%;
+                top: 1%;
+                border-radius: 15px;
+
+        }
+    }
+    @media (max-width: 768px){
+             .graf {
+                height: 640px;
+                width: 740px;
+                left: 1.5%;
+                top: 1%;
+                border-radius: 15px;
+
+            }
+    }
+
+
+
+
+
+
+
+
+
+
+
+     .png1 {
+            position: absolute;
+            top: 100%;
+            height: 750px;
+            width: 1540px;
+            border-radius: 15px;
+            left: 1%;
+
+     }
+     .png2 {
+            position: absolute;
+            height: 750px;
+            width: 750px;
+            border-radius: 15px;
+            left: 51%;
+
+     }
+     .png3 {
+            position: absolute;
+            left: 1%;
+            top: %;
+            height: 750px;
+            width: 750px;
+            border-radius: 15px;
+
+     }
+        .color {
+             background-color: #6C6C6C;
+        }
+
+        .nav{
+            display: none;
+            flex-direction: column;
+            position: fixed;
+            height: 33%;
+            width: 15%;
+            border-radius: 60px;
+            top: 0; bottom: 0; left: 0; right: 0;
+            z-index: 5000;
+            overflow-y: auto;
+            padding: 50px 40px;
+            background-color: #6C6C6C;
+            animation: burgerAnimation 0.4s;
+        }
+
+        .nav ul{
+            flex-direction: column;
+            row-gap: 30px;
+        }
+        .hest {
+            position: absolute;
+            top: 16%;
+            left: 11%;
+        }
+
+        .hest img {
+            height: 120px !important;
+            width: 120px !important;
+        }
+        .open{
+        display: flex !important;
+     }
+
+
+
+        .logo{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            border-radius: 50%;
+            border: 1px solid #FAF6F2;
+            width: 120px;
+            height: 120px;
+        }
+
+    @keyframes burgerAnimation {
+        from {opacity: 0}
+        to {opacity: 1}
+    }
+
+
+
+    @media (max-width: 1100px){
+             .png1 {
+                    position: absolute;
+                    top: 85%;
+                    height: 550px;
+                    width: 1020px;
+                    border-radius: 15px;
+                    left: 1%;
+
+             }
+             .png2 {
+                    position: absolute;
+                    height: 550px;
+                    width: 500px;
+                    border-radius: 15px;
+                    left: 1%;
+                    top: %;
+
+             }
+             .png3 {
+                    position: absolute;
+                    left: 51%;
+                    top: %;
+                    height: 550px;
+                    width: 500px;
+                    border-radius: 15px;
+
+             }
+
+    }
+        @media (max-width: 900px){
+             .png1 {
+                    position: absolute;
+                    top: 75%;
+                    height: 500px;
+                    width: 935px;
+                    border-radius: 15px;
+                    left: 1%;
+
+             }
+             .png2 {
+                    position: absolute;
+                    height: 500px;
+                    width: 450px;
+                    border-radius: 15px;
+                    left: 1%;
+                    top: %;
+
+             }
+             .png3 {
+                    position: absolute;
+                    left: 55%;
+                    top: %;
+                    height: 500px;
+                    width: 450px;
+                    border-radius: 15px;
+
+             }
+       }
+    @media (max-width: 768px){
+            .nav{
+                display: none;
+                flex-direction: column;
+                position: fixed;
+                max-height: 250px;
+                max-width: 250px;
+                border-radius: 60px;
+                top: 0; bottom: 0; left: 0; right: 0;
+                z-index: 5000;
+                overflow-y: auto;
+                padding: 50px 40px;
+                background-color: #6C6C6C;
+                animation: burgerAnimation 0.4s;
+            }
+             .png1 {
+                    position: absolute;
+                    top: 170%;
+                    height: 550px;
+                    width: 1000px;
+                    border-radius: 15px;
+                    left: 1%;
+
+             }
+             .png2 {
+                    position: absolute;
+                    height: 550px;
+                    width: 1000px;
+                    border-radius: 15px;
+                    left: 1%;
+                    top: 85%;
+
+             }
+             .png3 {
+                    position: absolute;
+                    left: 1%;
+                    top: %;
+                    height: 550px;
+                    width: 1000px;
+                    border-radius: 15px;
+
+             }
+    }
